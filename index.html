@@ -2018,7 +2018,7 @@ function renderFavourites() {
   authorGrid.innerHTML = "";
 
   if (!authors.length) {
-    authorGrid.innerHTML = "<p>Your favourite authors will appear here.</p>";
+    authorGrid.innerHTML = "<p>Your Favourite authors will appear here.</p>";
   }
 
   authors.forEach(name => {
@@ -2029,7 +2029,7 @@ function renderFavourites() {
     heading.textContent = name;
 
     const description = document.createElement("p");
-    description.textContent = "A Favourite Author in your Reading World.";
+    description.textContent = "A favourite author in your reading world.";
 
     const remove = document.createElement("button");
     remove.className = "secondary";
